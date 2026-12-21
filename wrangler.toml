@@ -1,8 +1,0 @@
-name = "bodimhub-lk"
-main = "src/index.js"
-compatibility_date = "2026-03-01"
-
-[[d1_databases]]
-binding = "DB"
-database_name = "bodimhub-lk-db"
-database_id = "ff6cda8f-5cb9-44d5-bd50-b592772461e8"
