@@ -1,8 +1,9 @@
 name = "bodimhub-lk"
 main = "worker.js"
-compatibility_date = "2026-12-22"
+compatibility_date = "2025-01-01"
 
 [[kv_namespaces]]
 binding = "ADS_KV"
 id = "7a650fe1afaf43a583a38067335553d9"
+
 
