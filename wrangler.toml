@@ -1,8 +1,4 @@
-name = "bodimhub-lk-worker"
-main = "src/index.js"
-compatibility_date = "2026-04-01"
+[[kv_namespaces]]
+binding = "ADS_KV"
+id = "7a650fe1afaf43a583a38067335553d9"
 
-[[d1_databases]]
-binding = "DB"
-database_name = "bodimhub-lk-db"
-database_id = "ff6cda8f-5cb9-44d5-bd50-b592772461e8"
