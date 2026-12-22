@@ -120,24 +120,4 @@ export default {
       const ads = await readAds(env);
       const idx = ads.findIndex((a) => a.id === id);
       if (idx === -1) {
-        return json({ error: "Not found" }, 404);
-      }
-
-      if (request.method === "POST" && action === "pin") {
-        ads[idx].pinned = !ads[idx].pinned;
-        await writeAds(env, ads);
-        return json({ ad: ads[idx] });
-      }
-
-      if (request.method === "DELETE") {
-        ads.splice(idx, 1);
-        await writeAds(env, ads);
-        return json({ ok: true });
-      }
-    }
-
-    return env.ASSETS
-      ? env.ASSETS.fetch(request)
-      : json({ error: "Not found" }, 404);
-  }
-};
+        return json({ error: "Not found" }, 404
